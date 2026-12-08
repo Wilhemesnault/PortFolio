@@ -1,64 +1,314 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio — Présentation</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio Wilhem Esnault</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Portfolio de compétences BTS SIO option SISR — Wilhem Esnault, 2025-2026. Stage chez Cogep Numérique, missions AP, CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<aside>
-  <div class="avatar">WE</div>
-  <div class="sidebar-name"></div>
-  <div class="sidebar-role"></div>
+<!-- ══════════ LOADER ══════════ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="ld-num"><span id="ld-n">0</span><small>%</small></div>
+  <div class="ld-label" id="ld-label">Démarrage des services…</div>
+  <div class="ld-bar"><i id="ld-bar"></i></div>
+</div>
 
-  <nav>
-    <a href="index.html" class="active"><span class="icon">◈</span> Présentation</a>
-    <a href="cv.html"><span class="icon">◎</span> CV</a>
-    <a href="missions.html"><span class="icon">◇</span> Missions AP</a>
-    <a href="stage.html"><span class="icon">◉</span> Stage</a>
-  </nav>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
 
-  <div class="sidebar-footer">
-    Portfolio de compétences<br>
-    <!-- MODIFIE : ton année scolaire -->
-    2025 – 2026
+<!-- ══════════ EN-TÊTE ══════════ -->
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#moi" aria-label="Wilhem Esnault, retour en haut">
+      <span class="logo-mark">WE</span>
+      <span class="logo-name">Wilhem</span>
+    </a>
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#methode">Méthode</a>
+      <a href="#stage">Stage</a>
+      <a href="#ap">Missions AP</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-sm btn-cta" href="#contact">Me contacter</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+    </button>
   </div>
-</aside>
+</header>
 
 <main>
-  <div class="page-header">
-    <div class="dot-row"><div class="dot accent"></div><div class="dot"></div><div class="dot"></div></div>
-    <h2>Présentation</h2>
-    <p>Qui suis-je ?</p>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero" id="moi">
+  <div class="stickers" id="stickers" aria-hidden="true">
+    <span class="sticker" data-depth="22" style="--x:60%;--y:9%;--mx:64%;--my:84%;background:var(--c1);color:#fff;--d:0s;rotate:-8deg">pfSense</span>
+    <span class="sticker" data-depth="34" style="--x:80%;--y:23%;--mx:6%;--my:91%;background:var(--zest);--d:1.2s;rotate:7deg">Active Directory</span>
+    <span class="sticker hide-sm" data-depth="16" style="--x:38%;--y:7%;background:var(--c4);--d:.6s;rotate:-4deg">Zabbix</span>
+    <span class="sticker hide-sm" data-depth="28" style="--x:88.5%;--y:47%;background:var(--c5);--d:2s;rotate:10deg">GLPI</span>
+    <span class="sticker hide-sm" data-depth="40" style="--x:26%;--y:66%;background:var(--c3);--d:1.6s;rotate:5deg">Veeam</span>
   </div>
 
-  <div class="card">
-    <div class="card-label">À propos</div>
-    <div class="card-body">
-      <!-- ══ MODIFIE : ta présentation personnelle ══ -->
-      <p class="intro-text">
-        Je m'appelle Wilhem, actuellement en BTS SIO option SISR.
-      Intéréssé par les réseaux et l'infrastructure informatique,
-      je développe mes compétences à travers mes cours, mes missions
-      d'AP et mes projets personnels.
-      </p>
-    </div>
-  </div>
+  <div class="wrap">
+    <span class="tag hero-tag"><span class="dot"></span>BTS SIO · option SISR · 2025 – 2026</span>
 
-  <div class="card">
-    <div class="card-label">Coordonnées</div>
-    <div class="card-body">
-      <!-- ══ MODIFIE : tes infos de contact ══ -->
-      Email : esnaultwilhem@gmail.com<br>
-      Téléphone : 07 83 11 53 95<br>
-      LinkedIn : www.linkedin.com/in/wilhem-esnault-820485332<br>
-      Ville : Le Mans, France
+    <h1 class="giant" aria-label="Wilhem Esnault">
+      <span class="row" aria-hidden="true" data-split>WILHEM</span>
+      <span class="row row-2" aria-hidden="true" data-split>ESNAULT</span>
+    </h1>
+
+    <div class="hero-grid">
+      <p class="hero-lede">Je construis et je <mark>sécurise</mark> des infrastructures réseau.</p>
+      <div class="hero-side">
+        <p>
+          Je m'appelle Wilhem, actuellement en BTS SIO option SISR. Intéressé par les réseaux
+          et l'infrastructure informatique, je développe mes compétences à travers mes cours,
+          mes missions d'AP et mes projets personnels.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#stage">
+            Voir mes missions
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#cv">Mon CV</a>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-cue" href="#methode"><span class="mouse"></span>Scroller pour découvrir</a>
+  </div>
+</section>
+
+<!-- ══════════ BANDEAUX ══════════ -->
+<div class="bands" aria-hidden="true">
+  <div class="band band-b"><div class="band-track" id="band-b"></div></div>
+  <div class="band band-a"><div class="band-track" id="band-a"></div></div>
+</div>
+
+<!-- ══════════ MÉTHODE (avant / après) ══════════ -->
+<section class="sec" id="methode">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rv">Zéro bricolage.</h2>
+      <p class="rv">Les services que j'ai déployés pendant le stage remplacent des tâches manuelles et fragiles.</p>
+    </div>
+
+    <div class="xgrid">
+      <a class="xcard rv" href="#m-s2" style="--bg:var(--c2);--fg:var(--c2-fg);text-decoration:none">
+        <span class="old"><b>×</b>Créer chaque compte à la main, sur chaque poste</span>
+        <span class="new">Un annuaire Active Directory répliqué sur deux serveurs.</span>
+        <span class="tag src">Mission 02 →</span>
+      </a>
+      <a class="xcard rv" href="#m-s2" style="--bg:var(--c2);--fg:var(--c2-fg);text-decoration:none;--dl:.06s">
+        <span class="old"><b>×</b>Installer les logiciels poste par poste</span>
+        <span class="new">Des GPO qui déploient et verrouillent tout automatiquement.</span>
+        <span class="tag src">Mission 02 →</span>
+      </a>
+      <a class="xcard rv" href="#m-s4" style="--bg:var(--c4);--fg:var(--c4-fg);text-decoration:none;--dl:.12s">
+        <span class="old"><b>×</b>Découvrir la panne quand l'utilisateur appelle</span>
+        <span class="new">Zabbix alerte dès qu'une machine tombe ou qu'un disque sature.</span>
+        <span class="tag src">Mission 04 →</span>
+      </a>
+      <a class="xcard rv" href="#m-s4" style="--bg:var(--c3);--fg:var(--c3-fg);text-decoration:none;--dl:.18s">
+        <span class="old"><b>×</b>Perdre ses données au premier incident</span>
+        <span class="new">Veeam sauvegarde toutes les VM et les restaure vite.</span>
+        <span class="tag src">Mission 04 →</span>
+      </a>
     </div>
   </div>
+</section>
+
+<!-- ══════════ STAGE ══════════ -->
+<section class="sec" id="stage" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rv">Le stage.</h2>
+      <p class="rv">Une infrastructure de test complète, montée sur Proxmox. Cinq missions, cinq couleurs.</p>
+    </div>
+
+    <div class="co">
+      <div class="pills rv">
+        <div class="pill"><span class="k">Entreprise</span><span class="v">Cogep Numérique</span></div>
+        <div class="pill"><span class="k">Secteur</span><span class="v">Réseaux (SISR)</span></div>
+        <div class="pill"><span class="k">Période</span><span class="v">18/05 → 19/06/26</span></div>
+        <div class="pill"><span class="k">Lieu</span><span class="v">Le Mans</span></div>
+      </div>
+      <div class="co-text rv">
+        <p>
+          COGEP Numérique (anciennement Sogec Informatique) est le service informatique du
+          groupe COGEP, un grand groupe de cabinets comptables français de plus de 2 100
+          collaborateurs. L'agence du Mans, située au 167 Quai Ledru-Rollin, compte une
+          équipe de 10 à 19 salariés dédiés à COGEP Numérique.
+        </p>
+        <p>
+          Elle accompagne ses clients en traitant leurs tickets (demandes ou problèmes
+          informatiques envoyés par les clients), en sécurisant leurs données, en gérant
+          leur réseau, en les aidant à choisir les bons outils numériques, et en leur
+          fournissant du matériel informatique comme des ordinateurs ou des switchs.
+        </p>
+        <p>
+          Ce qui distingue COGEP Numérique, c'est que ses techniciens travaillent dans les
+          mêmes locaux que les comptables et les avocats du groupe. Cela permet
+          d'accompagner les clients (pour certains) sur tous les aspects à la fois
+          (informatique, finance et droit) et au même endroit.
+        </p>
+      </div>
+    </div>
+
+    <!-- La gamme : rempli par script.js à partir de MISSIONS -->
+    <div class="range" id="range"></div>
+  </div>
+</section>
+
+<!-- ══════════ MISSIONS AP ══════════ -->
+<section class="sec" id="ap" style="background:var(--paper-2);border-radius:var(--r) var(--r) 0 0">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="rv">Missions AP.</h2>
+      <p class="rv">Semestre 1 et semestre 2 : les activités professionnelles menées en cours d'année.</p>
+    </div>
+
+    <div class="ap">
+      <article class="ap-item rv" data-open="false" style="background:var(--paper)">
+        <button class="ap-btn" aria-expanded="false">
+          <span class="ap-n">S1</span>
+          <span class="ap-t"><b>Analyse réseau — M2L</b><span>Mission 1 · Semestre 1</span></span>
+          <span class="ap-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="ap-panel"><div><p>
+          Dans le cadre du contexte M2L (Maison des Ligues de Lorraine), j'ai analysé
+          l'infrastructure réseau d'un site composé de quatre bâtiments hébergeant des ligues
+          sportives régionales. Cette mission m'a permis d'étudier l'organisation des baies de
+          brassage, le câblage réseau (catégorie 5 et 6), les équipements actifs (commutateurs,
+          routeur) ainsi que les services proposés aux utilisateurs : accès Internet mutualisé,
+          réseau Wifi, téléphonie IP, serveurs (DHCP, fichiers, impression, antiviral, NAS).
+        </p></div></div>
+      </article>
+
+      <article class="ap-item rv" data-open="false" style="background:var(--paper);--dl:.08s">
+        <button class="ap-btn" aria-expanded="false">
+          <span class="ap-n">S2</span>
+          <span class="ap-t"><b>Serveurs sur vCenter — Livresk</b><span>Mission 2 · Semestre 2</span></span>
+          <span class="ap-plus" aria-hidden="true">+</span>
+        </button>
+        <div class="ap-panel"><div><p>
+          Dans le cadre du projet d'infrastructure Livresk, j'ai créé et configuré deux machines
+          virtuelles sur l'hyperviseur vCenter : un serveur GLPI sous Debian 11 et un serveur
+          Annuaire sous Windows Server 2016. Chaque VM a été paramétrée avec une adresse IP fixe,
+          un masque de sous-réseau et une passerelle par défaut selon le plan d'adressage défini
+          en Mission 1. J'ai vérifié la connectivité entre les machines ainsi que l'accès à
+          Internet et la résolution DNS, garantissant le bon fonctionnement de la communication
+          TCP/IP au sein du sous-réseau serveur.
+        </p></div></div>
+      </article>
+    </div>
+
+    <div class="e5 rv">
+      <img src="IMG/tableau-apercu.jpg" alt="Première page du tableau de synthèse E5" data-zoom data-title="Tableau de synthèse E5 — BTS SIO">
+      <div>
+        <span class="tag" style="color:var(--zest)">Épreuve E5</span>
+        <h3 style="margin-top:.6rem">Tableau de synthèse.</h3>
+        <p>Annexe 8-1 : le récapitulatif des situations professionnelles présentées à l'épreuve E5.</p>
+        <div class="hero-actions">
+          <button class="btn" data-zoom-src="IMG/tableau-apercu.jpg" data-title="Tableau de synthèse E5 — BTS SIO">Agrandir</button>
+          <a class="btn btn-ghost" href="tableau-competences.pdf" target="_blank" rel="noopener">Ouvrir le PDF</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CV ══════════ -->
+<section class="sec" id="cv">
+  <div class="wrap">
+    <div class="cv">
+      <div class="cv-paper rv" data-zoom-src="IMG/CV_ESNAULT_Wilhem.png" data-title="CV — Wilhem Esnault" role="button" tabindex="0" aria-label="Agrandir le CV">
+        <img src="IMG/CV_ESNAULT_Wilhem.png" alt="CV de Wilhem Esnault">
+      </div>
+      <div>
+        <h2 class="rv" style="font-size:clamp(2.8rem,8vw,6rem)">Le CV.</h2>
+        <div class="facts">
+          <div class="fact rv"><div class="k">Formation</div><div class="v">BTS SIO option SISR</div></div>
+          <div class="fact rv" style="--dl:.05s"><div class="k">Avant</div><div class="v">Bac Pro SN option RISC</div></div>
+          <div class="fact rv" style="--dl:.1s"><div class="k">Mobilité</div><div class="v">Permis B + véhicule</div></div>
+          <div class="fact rv" style="--dl:.15s"><div class="k">Secteur</div><div class="v">Le Mans (72)</div></div>
+        </div>
+        <div class="hero-actions rv">
+          <button class="btn" data-zoom-src="IMG/CV_ESNAULT_Wilhem.png" data-title="CV — Wilhem Esnault">
+            Voir le CV en grand
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+          </button>
+          <a class="btn btn-ghost" href="IMG/CV_ESNAULT_Wilhem.png" download="CV_ESNAULT_Wilhem.png" target="_blank" rel="noopener">
+            Télécharger le CV
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ CONTACT ══════════ -->
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact rv">
+      <span class="blob" aria-hidden="true"></span>
+      <span class="blob blob-2" aria-hidden="true"></span>
+      <span class="tag" style="opacity:.8">Contact</span>
+      <h2 style="margin-top:.8rem">On en parle&nbsp;?</h2>
+      <div class="contact-rows">
+        <div class="crow">
+          <span style="min-width:0"><span class="k">E-mail</span><br><a class="v" href="mailto:esnaultwilhem@gmail.com">esnaultwilhem@gmail.com</a></span>
+          <button class="copy" data-copy="esnaultwilhem@gmail.com">Copier</button>
+        </div>
+        <div class="crow">
+          <span style="min-width:0"><span class="k">Téléphone</span><br><a class="v" href="tel:+33783115395">07 83 11 53 95</a></span>
+          <button class="copy" data-copy="07 83 11 53 95">Copier</button>
+        </div>
+        <div class="crow">
+          <span style="min-width:0"><span class="k">LinkedIn</span><br><a class="v" href="https://www.linkedin.com/in/wilhem-esnault-820485332" target="_blank" rel="noopener">wilhem-esnault ↗</a></span>
+        </div>
+        <div class="crow">
+          <span style="min-width:0"><span class="k">Ville</span><br><span class="v">Le Mans, France</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
+
+<footer class="foot">
+  <div class="foot-word" id="foot-word" aria-label="Wilhem" data-split>WILHEM</div>
+  <div class="wrap">
+    <div class="foot-line">
+      <span>Portfolio de compétences · BTS SIO SISR · 2025 – 2026</span>
+      <a href="#moi" style="text-decoration:none">Retour en haut ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════ FICHE MISSION ══════════ -->
+<div class="fiche" id="fiche" hidden role="dialog" aria-modal="true" aria-labelledby="fiche-title"></div>
+
+<!-- ══════════ VISIONNEUSE ══════════ -->
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Image en plein écran">
+  <div class="lb-bar">
+    <span class="t" id="lb-title"></span>
+    <span class="sp"></span>
+    <button class="fbtn" id="lb-zoom">Zoom</button>
+    <button class="fbtn" id="lb-close">Fermer ✕</button>
+  </div>
+  <div class="lb-stage" id="lb-stage"><img id="lb-img" src="" alt=""></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="script.js"></script>
 </body>
